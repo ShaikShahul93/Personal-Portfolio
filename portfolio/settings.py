@@ -129,4 +129,4 @@ STATICFILES_DIRS = [
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 media_url = '/media/'
-media_root = os.path.join(BASE_DIR, 'media')
+media_root = os.path.join(BASE_DIR,'portfolio' 'media')
