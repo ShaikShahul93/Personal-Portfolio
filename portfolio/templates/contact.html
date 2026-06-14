@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Shaik Shahul</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* Section */
+        .about{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .about h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:40px;
+        }
+
+        .about-card{
+            background:white;
+            max-width:900px;
+            margin:25px auto;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+            text-align:left;
+        }
+
+        .about-card h2{
+            color:#2563eb;
+            margin-bottom:15px;
+        }
+
+        .about-card p{
+            font-size:18px;
+            color:#555;
+            line-height:1.7;
+            margin-bottom:15px;
+        }
+
+        .about-card a{
+            color:#2563eb;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .about-card a:hover{
+            text-decoration:underline;
+        }
+
+        /* CONTACT FORM */
+        .contact-form input,
+        .contact-form textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:10px;
+            font-size:16px;
+        }
+
+        .contact-form button{
+            background:#2563eb;
+            color:white;
+            padding:12px 20px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .contact-form button:hover{
+            background:#1d4ed8;
+        }
+
+        .social-links a{
+            display:block;
+            margin:8px 0;
+            color:#2563eb;
+            font-weight:bold;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            .navbar{
+                flex-direction:column;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:15px;
+                margin-top:15px;
+            }
+
+            .about h1{
+                font-size:32px;
+            }
+
+            .about-card{
+                padding:25px;
+            }
+
+            .about-card p{
+                font-size:16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+    <section class="about">
+        <h1>Contact Me</h1>
+
+        <div class="about-card">
+
+            <h2> Contact Details</h2>
+
+            <div class="social-links">
+                <a href="https://wa.me/9121708489" target="_blank">
+                     WhatsApp
+                </a>
+
+                <a href="https://www.linkedin.com/in/shaik-shahul-17853a369" target="_blank">
+                     LinkedIn
+                </a>
+
+                <a href="https://github.com/yourusername" target="_blank">
+                  GitHub
+                </a>
+
+                <a href="https://instagram.com/yourprofile" target="_blank">
+                    Instagram
+                </a>
+
+                <p> Phone: +91-9550266973</p>
+                <p> Email: shaikshahul1316@gmail.com</p>
+            </div>
+
+            <hr style="margin:20px 0;">
+
+            <h2>Send Message</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </section>
+
+</body>
+</html>

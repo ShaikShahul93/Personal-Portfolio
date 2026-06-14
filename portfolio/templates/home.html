@@ -1,0 +1,299 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Shahul Portfolio</title>
+
+   <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #38bdf8;
+}
+
+/* Sections */
+section{
+    padding: 80px 10%;
+    text-align: center;
+}
+
+/* Home */
+#home h1{
+    color: #2563eb;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+img{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #2563eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    margin: 20px 0;
+}
+
+p{
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Headings */
+h2{
+    color: #2563eb;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+/* Skills */
+.skill-box{
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill-box:hover{
+    transform: translateY(-5px);
+    background: #1d4ed8;
+}
+
+/* Education & Certifications */
+#education, #certifications, #about, #contact{
+    background: white;
+    margin: 30px auto;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+#contact p{
+    margin: 10px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px){
+
+    /* Navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links li{
+    display: inline-block;
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #38bdf8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links{
+        display: flex;
+        flex-direction: row;   /* keeps buttons side by side */
+        flex-wrap: wrap;       /* moves to next line if needed */
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .logo{
+        margin-bottom: 10px;
+    }
+
+    #home h1{
+        font-size: 35px;
+    }
+
+    img{
+        width: 220px;
+        height: 220px;
+    }
+
+    h2{
+        font-size: 28px;
+    }
+
+    p{
+        font-size: 16px;
+    }
+
+    section{
+        padding: 50px 5%;
+    }
+}
+</style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Shaik Shahul</h1>
+
+        <img src="{% static 'images/shahul.jpeg' %}" alt="Shaik Shahul">
+
+        <p><b>Python Developer | Django Developer</b></p>
+
+        <p>
+            Seeking an entry-level opportunity to apply my knowledge in
+            Python, Django, SQL, and web development.
+        </p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an aspiring Python and Django Developer with knowledge of
+            Python, SQL, HTML, CSS, JavaScript, and web development.
+            I am passionate about building web applications and solving
+            real-world problems.
+        </p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+        <p><b>M.C.A - Computer Applications</b></p>
+        <p>Narayana Engineering College (2023 - 2025)</p>
+        <p><b>B.C.A - Computer Applications</b></p>
+        <p>Krishna Chaitanya Degree College (2020 - 2023)</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skill-box">Python</div>
+        <div class="skill-box">Django</div>
+        <div class="skill-box">SQL</div>
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <h2>Certifications</h2>
+
+        <ul>
+            <li>Python Programming Certificate</li>
+            <li>Django Web Development Certificate</li>
+            <li>SQL Certification</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: shaikshahul1316@gmail.com</p>
+        <p>Phone: +91 9550266973</p>
+        <p>LinkedIn: https://www.linkedin.com/in/shaik-shahul-17853a369</p>
+    </section>
+
+</body>

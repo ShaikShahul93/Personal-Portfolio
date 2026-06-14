@@ -1,0 +1,160 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Shaik Shahul</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* Education */
+        .education{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .education h1{
+            color:#2563eb;
+            margin-bottom:40px;
+            font-size:42px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card h2{
+            color:#2563eb;
+            margin-bottom:10px;
+        }
+
+        .card h3{
+            color:#444;
+            margin-bottom:10px;
+        }
+
+        .year{
+            font-weight:bold;
+            color:#555;
+        }
+
+        @media(max-width:768px){
+            .navbar{
+                flex-direction:column;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                margin-top:15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="education">
+        <h1>My Education</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Master of Computer Applications (MCA)</h2>
+                <h3>Narayana Engineering College, Nellore</h3>
+                <p class="year">2023 - 2025</p>
+            </div>
+
+            <div class="card">
+                <h2>Bachelor of Computer Applications (BCA)</h2>
+                <h3>Krishna Chaitanya Degree College</h3>
+                <p class="year">2020 - 2023</p>
+            </div>
+
+            <div class="card">
+                <h2>Intermediate</h2>
+                <h3>Jagan's Junior College</h3>
+                <p class="year">2018 - 2020</p>
+            </div>
+
+            <div class="card">
+                <h2>Secondary School Certificate (SSC)</h2>
+                <h3>Jawahar Bharathi English Medium School, Nellore</h3>
+                <p class="year">2017 - 2018</p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

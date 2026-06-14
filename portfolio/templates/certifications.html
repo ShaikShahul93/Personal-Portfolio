@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Shaik Shahul</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* Certifications Section */
+        .about{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .about h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:40px;
+        }
+
+        .about-card{
+            background:white;
+            max-width:900px;
+            margin:20px auto;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .about-card h2{
+            color:#2563eb;
+            margin-bottom:20px;
+        }
+
+        .about-card p{
+            font-size:18px;
+            color:#555;
+            line-height:1.8;
+            margin-bottom:20px;
+        }
+
+        .about-card a{
+            color:#2563eb;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .about-card a:hover{
+            text-decoration:underline;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            .navbar{
+                flex-direction:column;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:15px;
+                margin-top:15px;
+            }
+
+            .about h1{
+                font-size:32px;
+            }
+
+            .about-card{
+                padding:25px;
+            }
+
+            .about-card p{
+                font-size:16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+           <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Certifications Section -->
+    <section class="about">
+        <h1>Certifications</h1>
+
+        <!-- Card 1 -->
+        <div class="about-card">
+            <h2>Programming Certifications</h2>
+
+            <p>
+                 Python Programming Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+
+            <p>
+                 Django Web Development Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+
+            <p>
+                 SQL Database Management Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="about-card">
+            <h2>Web Development Certifications</h2>
+
+            <p>
+                 HTML, CSS & JavaScript Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+
+            <p>
+                 Bootstrap Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+
+            <p>
+                 Full Stack Development Certification <br>
+                <a href="https://your-certificate-link.com" target="_blank">
+                    View Certificate
+                </a>
+            </p>
+        </div>
+
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Shaik Shahul</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* Section */
+        .about{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .about h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:40px;
+        }
+
+        .about-card{
+            background:white;
+            max-width:900px;
+            margin:25px auto;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+            text-align:left;
+        }
+
+        .about-card h2{
+            color:#2563eb;
+            margin-bottom:15px;
+        }
+
+        .about-card p{
+            font-size:18px;
+            color:#555;
+            line-height:1.7;
+            margin-bottom:15px;
+        }
+
+        .about-card a{
+            color:#2563eb;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .about-card a:hover{
+            text-decoration:underline;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            .navbar{
+                flex-direction:column;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:15px;
+                margin-top:15px;
+            }
+
+            .about h1{
+                font-size:32px;
+            }
+
+            .about-card{
+                padding:25px;
+            }
+
+            .about-card p{
+                font-size:16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+<li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- PROJECTS SECTION -->
+    <section class="about">
+        <h1>Projects</h1>
+
+        <div class="about-card">
+            <h2> Cafe Coffee Management System</h2>
+            <p>
+                Django-based system for managing coffee shop orders,
+                customers, and menu items.
+            </p>
+            <a href="#" target="_blank">🔗 View Project</a>
+        </div>
+
+        <div class="about-card">
+            <h2> Personal Portfolio Website</h2>
+            <p>
+                Responsive portfolio website built using HTML, CSS,
+                Bootstrap, and Django.
+            </p>
+            <a href="#" target="_blank">🔗 View Project</a>
+        </div>
+
+        <div class="about-card">
+            <h2> Face Morph Attack Detection</h2>
+            <p>
+                Machine learning project to detect and prevent biometric
+                face morphing attacks.
+            </p>
+            <a href="#" target="_blank">🔗 View Project</a>
+        </div>
+
+        <div class="about-card">
+            <h2>😂 Meme Generator</h2>
+            <p>
+                Python Django app to generate memes using images and text.
+            </p>
+            <a href="#" target="_blank">🔗 View Project</a>
+        </div>
+
+    </section>
+
+</body>
+</html>

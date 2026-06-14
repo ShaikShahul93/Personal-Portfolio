@@ -1,0 +1,205 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Shaik Shahul</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#0f172a;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        .nav-links a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* About Section */
+        .about{
+            padding:60px 10%;
+            text-align:center;
+        }
+
+        .about h1{
+            color:#2563eb;
+            font-size:42px;
+            margin-bottom:40px;
+        }
+
+        .about-card{
+            background:white;
+            max-width:900px;
+            margin:auto;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .profile-pic{
+            width:220px;
+            height:220px;
+            border-radius:50%;
+            object-fit:cover;
+            border:5px solid #2563eb;
+            margin-bottom:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .about-card h2{
+            color:#2563eb;
+            margin-bottom:10px;
+        }
+
+        .about-card h3{
+            color:#555;
+            margin-bottom:20px;
+        }
+
+        .about-card p{
+            font-size:18px;
+            color:#666;
+            line-height:1.8;
+            margin-bottom:15px;
+        }
+
+        /* Responsive */
+        @media(max-width:768px){
+
+            .navbar{
+                flex-direction:column;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:15px;
+                margin-top:15px;
+            }
+
+            .about-card{
+                padding:25px;
+            }
+
+            .profile-pic{
+                width:180px;
+                height:180px;
+            }
+
+            .about h1{
+                font-size:32px;
+            }
+
+            .about-card p{
+                font-size:16px;
+            }
+            .skills-list{
+    display: flex;
+    flex-direction: column;   /* Top to Bottom */
+    gap: 10px;                /* Space between skills */
+    align-items: flex-start;  /* Align to left */
+}
+
+.skill{
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Shaik Shahul</div>
+
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'education' %}">Education</a></li>
+            <li><a href="{% url 'skills' %}">Skills</a></li>
+            <li><a href="{% url 'certifications' %}">Certifications</a></li>
+            <li><a href="{% url 'projects' %}">Projects</a></li>
+            <li><a href="{% url 'contact' %}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about">
+        <h1>About Me</h1>
+
+        <div class="about-card">
+
+            <img src="{% static 'images/shahul.jpeg' %}"
+                 alt="Shaik Shahul"
+                 class="profile-pic">
+
+            <h2>Shaik Shahul</h2>
+
+            <h2>Technical Skills</h2>
+
+            <div class="skills-container">
+                <span class="skill">Python</span>
+                <span class="skill">Django</span>
+                <span class="skill">SQL</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">Bootstrap</span>
+                <span class="skill">Git & GitHub</span>
+                <span class="skill">REST API</span>
+                <span class="skill">MySQL</span>
+            </div>
+
+            <p>
+                I possess strong knowledge in Python programming and the
+                Django framework for developing web applications. I also
+                have experience with SQL databases, frontend technologies,
+                version control using GitHub, and REST APIs.
+            </p>
+
+        </div>
+
+
+    </section>
+
+</body>
+</html>
